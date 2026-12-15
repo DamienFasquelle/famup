@@ -1,0 +1,31 @@
+# Dépendances
+api/node_modules/
+.pnpm-store/
+
+# Compilation
+dist/
+build/
+*.tsbuildinfo
+
+# Tests
+coverage/
+
+# Variables d'environnement : jamais de secrets dans Git
+.env
+.env.*
+!.env.example
+
+# Journaux
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# IntelliJ / éditeurs
+.idea/
+.vscode/
+*.iml
+
+# Système
+.DS_Store
+Thumbs.db
